@@ -1,14 +1,17 @@
+> [!IMPORTANT]
+> **This Go version is archived.** Jump is now a native macOS app and CLI: **[denniseilander/jump](https://github.com/denniseilander/jump)**.
+
 <div align="center">
 
 # ⚡ jump
 
 **Native SSH launcher for the terminal**
 
-![GitHub release](https://img.shields.io/github/v/release/denniseilander/jump)
-![Downloads](https://img.shields.io/github/downloads/denniseilander/jump/total)
-![CI](https://img.shields.io/github/actions/workflow/status/denniseilander/jump/ci.yml?label=CI)
-![Go version](https://img.shields.io/github/go-mod/go-version/denniseilander/jump)
-![License](https://img.shields.io/github/license/denniseilander/jump)
+![GitHub release](https://img.shields.io/github/v/release/denniseilander/jump-go)
+![Downloads](https://img.shields.io/github/downloads/denniseilander/jump-go/total)
+![CI](https://img.shields.io/github/actions/workflow/status/denniseilander/jump-go/ci.yml?label=CI)
+![Go version](https://img.shields.io/github/go-mod/go-version/denniseilander/jump-go)
+![License](https://img.shields.io/github/license/denniseilander/jump-go)
 
 ![jump TUI demo](assets/demo.png)
 
@@ -47,13 +50,13 @@
 **macOS / Linux:**
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/denniseilander/jump/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/denniseilander/jump-go/main/install.sh | sh
 ```
 
 **Windows (PowerShell):**
 
 ```powershell
-irm https://raw.githubusercontent.com/denniseilander/jump/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/denniseilander/jump-go/main/install.ps1 | iex
 ```
 
 <details>
@@ -62,7 +65,7 @@ irm https://raw.githubusercontent.com/denniseilander/jump/main/install.ps1 | iex
 **With Go:**
 
 ```bash
-go install github.com/denniseilander/jump/cmd/jump@latest
+go install github.com/denniseilander/jump-go/cmd/jump@latest
 ```
 
 Make sure `$(go env GOPATH)/bin` is on your `$PATH`.
@@ -70,14 +73,14 @@ Make sure `$(go env GOPATH)/bin` is on your `$PATH`.
 **From source:**
 
 ```bash
-git clone https://github.com/denniseilander/jump.git
+git clone https://github.com/denniseilander/jump-go.git
 cd jump
 make install
 ```
 
 **Manual download:**
 
-Download the binary for your platform from the [Releases](https://github.com/denniseilander/jump/releases) page and place it on your `$PATH`.
+Download the binary for your platform from the [Releases](https://github.com/denniseilander/jump-go/releases) page and place it on your `$PATH`.
 
 </details>
 
